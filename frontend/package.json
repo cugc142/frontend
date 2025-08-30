@@ -1,0 +1,24 @@
+{
+  "name": "frontend-expedientes",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.24.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.40",
+    "@types/react-dom": "^18.2.18",
+    "@types/node": "^20.11.19",
+    "typescript": "^5.4.2",
+    "vite": "^5.2.0"
+  }
+}
